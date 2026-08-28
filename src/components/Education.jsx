@@ -20,9 +20,9 @@ const Education = () => {
             <div className="absolute inset-0 bg-gradient-to-br from-accent-blue/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
             <div className="relative z-10 flex flex-col h-full">
               <span className="inline-block px-3 py-1 mb-6 rounded-full bg-accent-blue/10 border border-accent-blue/20 text-accent-blue font-mono text-xs font-semibold uppercase self-start">
-                Ongoing
+                2023 - 2026
               </span>
-              <h3 className="font-display font-bold text-xl text-ink mb-2">Master of Business Administration</h3>
+              <h3 className="font-display font-bold text-xl text-ink mb-2">Master of Business Administration (MBA)</h3>
               <p className="text-secondary font-medium mb-6">North South University</p>
               <div className="mt-auto pt-6 border-t border-line/50">
                 <p className="text-sm font-mono text-mute">Major: <span className="text-secondary">Finance</span></p>
@@ -37,11 +37,11 @@ const Education = () => {
               <span className="inline-block px-3 py-1 mb-6 rounded-full bg-surface border border-line text-mute font-mono text-xs font-semibold uppercase self-start">
                 2018 – 2023
               </span>
-              <h3 className="font-display font-bold text-xl text-ink mb-2">B.Sc. in Computer Science & Engineering</h3>
+              <h3 className="font-display font-bold text-xl text-ink mb-2">B.Sc. in Computer Science & Engineering (CSE)</h3>
               <p className="text-secondary font-medium mb-6">American International University-Bangladesh</p>
               <div className="mt-auto pt-6 border-t border-line/50">
                 <p className="text-sm font-mono text-mute">Major: <span className="text-secondary">Information Systems</span></p>
-                <p className="text-sm font-mono text-mute mt-1">CGPA: <span className="text-secondary">3.08</span></p>
+                
               </div>
             </div>
           </div>
